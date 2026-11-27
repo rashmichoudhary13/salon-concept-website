@@ -39,7 +39,7 @@ export default function Home() {
       <section className="hero-section">
         <div className="hero-container">
           <div className="hero-content">
-            <span className="hero-badge">🏆 Haircraft S4 Winner</span>
+            <span className="hero-badge">🏆 Haircraft S3 Winner</span>
             <h1 className="hero-title">
               Luxury Hair Transformations That Turn Heads
             </h1>
